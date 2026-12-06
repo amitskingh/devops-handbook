@@ -251,22 +251,7 @@ Output: the script, encoded as base64 text, which is the format EC2 expects for 
 
 ## Pseudo parameters
 
-Values CloudFormation provides automatically — no need to declare them.
-
-| Pseudo parameter | Value |
-|---|---|
-| `AWS::Region` | Region being deployed to, e.g. `ap-south-1` |
-| `AWS::AccountId` | Your 12-digit account ID, e.g. `123456789012` |
-| `AWS::StackName` | Name of the stack, e.g. `ai-sre-dev` |
-| `AWS::StackId` | ARN of the stack |
-| `AWS::Partition` | `aws` (or `aws-cn`, `aws-us-gov`) |
-| `AWS::NoValue` | Removes a property when used with `!If` |
-
-```yaml
-Tags:
-  - Key: Name
-    Value: !Sub '${AWS::StackName}-web'   # ai-sre-dev-web
-```
+Built-in values like `AWS::Region`, `AWS::AccountId` and `AWS::StackName` that you use with `!Ref` or inside `!Sub`. See [Parameters → Pseudo parameters](04-parameters.md#pseudo-parameters) for the full list and examples.
 
 ---
 
