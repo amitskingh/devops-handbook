@@ -55,7 +55,7 @@ aws s3 sync ./dist s3://my-bucket/
 
 AWS publishes **public parameters** under `/aws/service/...`, such as the latest AMI IDs and ECS/EKS-optimized images, and keeps them up to date. You can read them from the CLI, or reference them in CloudFormation (see [CloudFormation → Parameters](../06-cloudformation/04-parameters.md#always-getting-the-latest-ami)).
 
-> For storing **your own** settings and secrets in Parameter Store, see [Config & Secrets](../07-config-and-secrets/config-and-secrets.md).
+> For storing **your own** settings and secrets in Parameter Store, see [Config & Secrets](../07-config-and-secrets/02-config-and-secrets-notes.md).
 
 ### Finding a parameter: drill down like folders
 
