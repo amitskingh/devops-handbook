@@ -8,7 +8,7 @@ Personal notes and cheatsheets for Docker, Kubernetes, AWS deployments, CI/CD, G
 
 ```
 devops-handbook/
-├── aws/          # EC2 deployments, Nginx, production architecture
+├── aws/          # AWS learning path: CLI, EC2, S3, VPC, CloudFormation, deployments
 ├── docker/       # Docker & Docker Compose
 ├── github/       # GitHub repository settings
 ├── kubernetes/   # Kubernetes concepts & local setup
@@ -32,11 +32,23 @@ devops-handbook/
 - [Kubernetes Naming Conventions](./kubernetes/kubernetes-naming-conventions.md) — Labels, ports, and name matching rules
 - [Kubernetes Minikube Setup](./kubernetes/kubernetes-minikube-setup.md) — Local cluster setup with Minikube
 
-## ☁️ AWS (Deployment & CI/CD)
+## ☁️ AWS
 
-- [Fullstack Deployment (EC2 + Docker + CI/CD)](./aws/fullstack-deployment-ec2-docker-cicd.md) — End-to-end EC2, Docker, Nginx, and CI/CD guide
-- [Production Architecture (Docker + CI/CD)](./aws/production-architecture-docker-cicd.md) — Evolution to a fully containerized EC2 setup
-- [Nginx Deployment Permissions](./aws/nginx-deployment-permissions.md) — Fixing Nginx / GitHub Actions frontend permissions on EC2
+Full learning index: [aws/README.md](./aws/README.md)
+
+- [Introduction](./aws/01-introduction/introduction.md) — Cloud basics and IAM
+- [AWS CLI](./aws/02-cli/aws-cli.md) — Setup and everyday commands
+- [EC2](./aws/03-ec2/ec2.md) — Virtual servers
+- [S3](./aws/04-s3/s3.md) — Object storage
+- [VPC](./aws/05-vpc/) — Networking, subnets, NAT, ALB
+- [CloudFormation](./aws/06-cloudformation/README.md) — Infrastructure as Code
+- [Config & Secrets](./aws/07-config-and-secrets/README.md) — Parameter Store, Secrets Manager, AppConfig
+
+**Separate project: basic EC2 deployment**
+
+- [Fullstack Deployment (EC2 + Docker + CI/CD)](./aws/deployments/fullstack-deployment-ec2-docker-cicd.md) — End-to-end EC2, Docker, Nginx, and CI/CD guide
+- [Production Architecture (Docker + CI/CD)](./aws/deployments/production-architecture-docker-cicd.md) — Evolution to a fully containerized EC2 setup
+- [Nginx Deployment Permissions](./aws/deployments/nginx-deployment-permissions.md) — Fixing Nginx / GitHub Actions frontend permissions on EC2
 
 ## 🐙 GitHub
 

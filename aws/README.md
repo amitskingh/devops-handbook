@@ -30,6 +30,7 @@ aws/
 ### 2. AWS CLI
 - [AWS CLI](02-cli/aws-cli.md): what the CLI is, install, configure, command structure, when to use it
 - [Commands](02-cli/commands.md): commands I'm learning, grouped by service (EC2, S3, SSM)
+- [Profiles & AI Agents](02-cli/profiles-and-ai-agents.md): multiple CLI profiles, a limited IAM user for AI agents, the Agent Toolkit and AWS MCP Server
 
 ### 3. EC2
 - [EC2](03-ec2/ec2.md): fundamentals, instance types, networking, security, best practices
@@ -43,10 +44,10 @@ aws/
 - [Private Subnets, NAT, Auto Scaling & ALB](05-vpc/private-subnets-nat-alb.md): hands-on lab notes (`ap-south-1`)
 
 ### 6. CloudFormation
-- [CloudFormation index](06-cloudformation/README.md): templates, stacks, resources, parameters, functions, outputs, mappings, conditions, metadata, CLI, hands-on
+- [CloudFormation index](06-cloudformation/README.md): templates, stacks, resources, parameters, functions, outputs, mappings, conditions, CLI, metadata
 
 ### 7. Config & Secrets
-- [Config & Secrets](07-config-and-secrets/config-and-secrets.md): Parameter Store, Secrets Manager and AppConfig (Systems Manager), and when to use each
+- [Config & Secrets index](07-config-and-secrets/README.md): Parameter Store, Secrets Manager and AppConfig: guide in three levels, detailed notes, and a hands-on DB secret lab
 
 ---
 
