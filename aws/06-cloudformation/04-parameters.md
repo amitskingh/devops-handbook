@@ -105,7 +105,7 @@ aws cloudformation deploy \
   --parameter-overrides EnvName=dev InstanceType=t3.small
 ```
 
-> **Secrets:** don't pass real passwords as parameters if you can avoid it. Use AWS Secrets Manager or SSM SecureString via dynamic references, e.g. `'{{resolve:secretsmanager:MySecret:SecretString:password}}'`. See [Config & Secrets](../07-config-and-secrets/config-and-secrets.md) for when to use Parameter Store vs Secrets Manager.
+> **Secrets:** don't pass real passwords as parameters if you can avoid it. Use AWS Secrets Manager or SSM SecureString via dynamic references, e.g. `'{{resolve:secretsmanager:MySecret:SecretString:password}}'`. See [Config & Secrets](../07-config-and-secrets/02-config-and-secrets-notes.md) for when to use Parameter Store vs Secrets Manager.
 
 ---
 

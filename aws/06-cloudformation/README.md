@@ -17,8 +17,7 @@
 | 6 | [Outputs](06-outputs.md) | Returning values and sharing them across stacks |
 | 7 | [Mappings & Conditions](07-mappings-and-conditions.md) | Lookup tables and conditional resource creation |
 | 8 | [Stack Lifecycle & CLI](08-stack-lifecycle-cli.md) | Deploy, update, change sets, rollback, delete, drift |
-| 9 | [Hands-on Example](09-hands-on-example.md) | A complete template tying everything together |
-| 10 | [Metadata](10-metadata.md) | Custom metadata and grouping parameters in the console |
+| 9 | [Metadata](09-metadata.md) | Custom metadata and grouping parameters in the console |
 
 ---
 
