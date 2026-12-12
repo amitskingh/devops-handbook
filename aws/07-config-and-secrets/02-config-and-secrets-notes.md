@@ -3,6 +3,8 @@
 > Learning perspective: Cloud Engineering & DevOps  
 > Focus: Where an app's settings and secrets should live on AWS, and how to choose between the three services.
 
+[← Guide](01-config-and-secrets-guide.md) · [Index](README.md) · [Next: Hands-on DB Secret →](03-hands-on-db-secret.md)
+
 ---
 
 ## 1. The problem these services solve
@@ -276,6 +278,7 @@ Resources:
 ```
 
 - `GenerateSecretString` creates a random password, so the password is never written anywhere by a human.
+- Step-by-step walkthrough of this example: [Hands-on: A Database Secret with CloudFormation](03-hands-on-db-secret.md).
 - CloudFormation **can't create a `SecureString` parameter** (`AWS::SSM::Parameter` supports only `String` and `StringList`). Create those from the CLI or console, or use Secrets Manager instead.
 
 ---
