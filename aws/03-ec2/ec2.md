@@ -496,6 +496,8 @@ An Elastic IP (EIP) is a static public IPv4 address allocated to your AWS accoun
 
 Elastic IPs are useful when a server needs a stable public IPv4 address.
 
+To create one from a template, see [Elastic IP in CloudFormation](../06-cloudformation/10-elastic-ip.md).
+
 ---
 
 ## 13. EBS — Elastic Block Store

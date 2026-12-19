@@ -1,6 +1,6 @@
 # 9. Metadata
 
-[← Stack Lifecycle & CLI](08-stack-lifecycle-cli.md) · [Index](README.md)
+[← Stack Lifecycle & CLI](08-stack-lifecycle-cli.md) · [Index](README.md) · [Next: Elastic IP →](10-elastic-ip.md)
 
 ---
 
