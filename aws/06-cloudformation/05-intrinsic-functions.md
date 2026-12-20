@@ -60,7 +60,7 @@ What `!Ref` returns depends on the resource type:
 | `AWS::SNS::Topic` | Topic ARN |
 | A parameter | The parameter's value |
 
-> Check the "Return values" section of each resource's docs page.
+> For any other type, see [Finding Return Values](11-finding-return-values.md).
 
 ---
 
