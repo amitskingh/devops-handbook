@@ -18,6 +18,9 @@
 | 7 | [Mappings & Conditions](07-mappings-and-conditions.md) | Lookup tables and conditional resource creation |
 | 8 | [Stack Lifecycle & CLI](08-stack-lifecycle-cli.md) | Deploy, update, change sets, rollback, delete, drift |
 | 9 | [Metadata](09-metadata.md) | Custom metadata and grouping parameters in the console |
+| 10 | [Elastic IP](10-elastic-ip.md) | `AWS::EC2::EIP`: a fixed public IP for a server or NAT Gateway |
+| 11 | [Finding Return Values](11-finding-return-values.md) | Looking up what `!Ref` and `!GetAtt` return for any resource, with a lab |
+| 12 | [Linting and Testing](12-linting-and-testing.md) | Catching template mistakes with `cfn-lint`, test deployments with `taskcat` |
 
 ---
 
