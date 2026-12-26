@@ -3,6 +3,8 @@
 > Learning perspective: Cloud Engineering & DevOps
 > Folders are numbered in the suggested learning order.
 
+**Revising?** Use the [Revision Guide](REVISION.md): a 1–2 day quick sheet, a 7-day plan, or the in-depth path.
+
 ---
 
 ## Structure
@@ -17,6 +19,7 @@ aws/
 ├── 06-cloudformation/   # Infrastructure as Code
 ├── 07-config-and-secrets/ # Parameter Store, Secrets Manager, AppConfig
 ├── deployments/         # Separate project: a basic EC2 + Docker + CI/CD deployment (not part of the numbered path)
+├── REVISION.md          # Revision paths by time available, and a tracker
 └── README.md
 ```
 
@@ -44,7 +47,7 @@ aws/
 - [Private Subnets, NAT, Auto Scaling & ALB](05-vpc/private-subnets-nat-alb.md): hands-on lab notes (`ap-south-1`)
 
 ### 6. CloudFormation
-- [CloudFormation index](06-cloudformation/README.md): templates, stacks, resources, parameters, functions, outputs, mappings, conditions, CLI, metadata
+- [CloudFormation index](06-cloudformation/README.md): templates, stacks, resources, parameters, functions, outputs, mappings, conditions, CLI, metadata, Elastic IP
 
 ### 7. Config & Secrets
 - [Config & Secrets index](07-config-and-secrets/README.md): Parameter Store, Secrets Manager and AppConfig: guide in three levels, detailed notes, and a hands-on DB secret lab
