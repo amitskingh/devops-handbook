@@ -12,6 +12,7 @@ devops-handbook/
 ├── docker/       # Docker & Docker Compose
 ├── github/       # GitHub repository settings
 ├── kubernetes/   # Kubernetes concepts & local setup
+├── linux/        # Linux terminal commands & Bash loops
 ├── tooling/      # Linting & formatting (ESLint, Prettier, Ruff)
 └── README.md
 ```
@@ -32,9 +33,16 @@ devops-handbook/
 - [Kubernetes Naming Conventions](./kubernetes/kubernetes-naming-conventions.md) — Labels, ports, and name matching rules
 - [Kubernetes Minikube Setup](./kubernetes/kubernetes-minikube-setup.md) — Local cluster setup with Minikube
 
+## 🐧 Linux
+
+- [Linux Terminal Commands](./linux/linux-commands.md) — Most-used commands, beginner to advanced
+- [Bash Loops (with Python Equivalents)](./linux/bash-loops.md) — Most-used loops, beginner to advanced, side by side with Python
+
 ## ☁️ AWS
 
 Full learning index: [aws/README.md](./aws/README.md)
+
+Revising or preparing for an interview: [AWS Revision Guide](./aws/REVISION.md)
 
 - [Introduction](./aws/01-introduction/introduction.md) — Cloud basics and IAM
 - [AWS CLI](./aws/02-cli/aws-cli.md) — Setup and everyday commands
